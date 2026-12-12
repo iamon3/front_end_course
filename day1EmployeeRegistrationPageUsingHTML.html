@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Registration</title>
+</head>
+<body>
+    <h1>Employee Registration</h1>
+    <form>
+        <label for="empName">Employee Name</label>
+        <input type="text"  id="empName">
+        <br><br>
+
+        <label for="empEmail">Email</label>
+        <input type="email"  id="empEmail">
+        <br><br>
+
+        <label for="empAge">Age</label>
+        <input type="number"  id="empAge">
+        <br><br>
+
+        <label for="empDept">Department</label>
+        <select id="empDept" required>
+            <option value="engineering">Engineering</option>
+            <option value="finance">Finance</option>
+            <option value="hr">HR</option>
+            <option value="operations">Operations</option>
+        </select>
+        <br><br>
+
+        <label for="empGender">Gender</label>
+        <label>
+            <input type="radio" name="gender" value="male">
+            Male
+        </label>
+        <label>
+            <input type="radio" name="gender" value="female">
+            Female
+        </label>
+        <label>
+            <input type="radio" name="gender" value="other">
+            Other
+        </label>
+        <br><br>
+    
+        <label for="empSkills">Skills</label>
+        <label>
+            <input type="checkbox" name="empSkills" value="java">
+            Java    
+        </label>
+        
+        <label>
+            <input type="checkbox" name="empSkills" value="springBoot">
+            Spring Boot
+        </label>
+        
+        <label>
+            <input type="checkbox" name="empSkills" value="react">
+            React
+        </label>
+        
+        <label>
+            <input type="checkbox" name="empSkills" value="sql">
+            SQL
+        </label>
+        <br><br>
+
+        <label for="joiningDate">Joining Date</label>
+        <input type="date" id="joiningDate" name="joiningDate">
+        <br><br>
+
+        <label for="empAddress">Address</label>
+        <textarea cols="40" rows="4" id="empAddress" name="empAddress"></textarea>
+        <br><br>
+
+        <button type="submit">Save</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <h1>Employee List</h1>
+    <table>
+        <thead>            
+            <tr>
+                <th scope="col">Employee ID</th>
+                <th scope="col">Employee Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Department</th>
+                <th scope="col">Action</th>            
+            </tr>
+        </thead>    
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ashok</td>
+                <td>ashok@test.com</td>
+                <td>Finance</td>
+                <td>None</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Ross</td>
+                <td>ross@test.com</td>
+                <td>Accounting</td>
+                <td>None</td>
+            </tr>
+        </tbody>    
+    </table>
+</body>
+</html>
